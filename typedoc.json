@@ -1,10 +1,10 @@
 {
     "$schema": "https://typedoc.org/schema.json",
-    "extends": ["@dragee-io/type/typedoc.json"],
+    "extends": ["@fixentropy-io/type/typedoc.json"],
     "name": "DDD Grapher",
     "entryPoints": ["src/graphs"],
     "out": "docs",
     "navigationLinks": {
-        "GitHub": "https://github.com/dragee-io/ddd-grapher"
+        "GitHub": "https://github.com/fixentropy-io/ddd-grapher"
     }
 }

@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import type { Dragee } from '@dragee-io/type/common';
+import type { Dragee } from '@fixentropy-io/type/common';
 import dddClassDiagram from '..';
 
 const graphId = 'ddd/class-diagram';

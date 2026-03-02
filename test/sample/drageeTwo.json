@@ -1,5 +1,5 @@
 {
-    "name": "io.dragee.rules.relation.DrageeTwo",
+    "name": "io.fixentropy.rules.relation.DrageeTwo",
     "profile": "ddd/entity",
     "depends_on": {}
 }
