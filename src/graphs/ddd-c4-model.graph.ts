@@ -5,7 +5,7 @@
  *
  * @module C4 Model
  */
-import type { Dragee } from '@dragee-io/type/common';
+import type { Dragee } from '@fixentropy-io/type/common';
 
 const drawHandlerC4Model = (dragees: Dragee[]) => {
     if (!dragees?.length) return '';

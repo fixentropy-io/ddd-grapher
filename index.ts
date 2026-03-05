@@ -1,4 +1,4 @@
-import { findGraphs } from '@dragee-io/type/grapher';
+import { findGraphs } from '@fixentropy-io/type/grapher';
 
 export default {
     namespace: 'ddd',

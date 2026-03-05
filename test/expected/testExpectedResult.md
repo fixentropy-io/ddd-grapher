@@ -1,6 +1,6 @@
 ```mermaid
 	classDiagram
-	namespace io-dragee-rules-relation {
+	namespace io-fixentropy-rules-relation {
 		class DrageeOne {
 			<<ddd/aggregate>>
 		}
@@ -12,7 +12,7 @@
 	DrageeOne --> DrageeTwo : field, constructor, method_param
 	DrageeOne --> DrageeThree : constructor, method_param
 
-	namespace io-dragee-rules-anotherPackage {
+	namespace io-fixentropy-rules-anotherPackage {
 		class DrageeThree {
 			<<ddd/value_object>>
 		}
